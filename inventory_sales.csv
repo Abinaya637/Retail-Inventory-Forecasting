@@ -1,0 +1,6 @@
+Product,Stock,Minimum_Stock,Status,Reorder_Quantity,Sales_Category,Average_Daily_Sales
+Grocery,100,30,Normal,0,GROCERY I,3776.9721000043983
+Beverages,25,20,Normal,0,BEVERAGES,2385.7931512272366
+Dairy,15,25,Low Stock,10,DAIRY,709.1548891528108
+Books,8,10,Low Stock,2,BOOKS,0.07079704407495381
+Cleaning,50,20,Normal,0,CLEANING,1072.4167436438813

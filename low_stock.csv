@@ -1,0 +1,3 @@
+Product,Stock,Minimum_Stock,Status,Reorder_Quantity,Sales_Category,Average_Daily_Sales
+Dairy,15,25,Low Stock,10,DAIRY,709.1548891528108
+Books,8,10,Low Stock,2,BOOKS,0.07079704407495381
